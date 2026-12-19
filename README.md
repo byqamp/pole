@@ -1,5 +1,5 @@
- <p align="center">
-  <img src="wordmark-black.png" width="280" alt="Поле">
+<p align="center">
+  <img src="wordmark-transparent.png" width="280" alt="Поле">
 </p>
 
 <h3 align="center">Пространство для твоих тренировок.</h3>
