@@ -16,6 +16,14 @@
 
 Первая версия готовится к выпуску.
 
+## Скриншоты
+
+<p align="center">
+  <img src="01-field.png" width="30%" alt="Поле">
+  <img src="03-block-tools.png" width="30%" alt="Функции блока">
+  <img src="05-analytics.png" width="30%" alt="Аналитика">
+</p>
+
 ## Автор
 
 - [TG](https://t.me/byqamp)
