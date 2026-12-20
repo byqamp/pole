@@ -14,7 +14,7 @@
 
 ## Скачать
 
-Первая версия готовится к выпуску.
+[Скачать Поле 1.0 для Android](https://github.com/byqamp/pole/releases/latest)
 
 ## Скриншоты
 
